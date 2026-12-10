@@ -56,15 +56,15 @@
   <div class="hero-text">
     <p class="hi">Hi, I'm <i></i></p>
     <h1>Deep <em>Roy</em></h1>
-    <p class="role">Junior Software Developer &amp; Python / Django Backend</p>
+    <p class="role">Python/Django Backend &amp; Full-Stack Developer</p>
     <p class="lead">
-      I build web apps that work from the database to the screen. I've shipped three
-      full-stack projects, including a machine learning model with about 90% test
-      accuracy running inside a live Django site.
+      I build full-stack web applications from database design to responsive user
+      interfaces. My projects include a live local discovery platform, an e-commerce
+      platform, and a Django machine learning application.
     </p>
     <div class="actions">
       <a href="#work" class="btn btn-main">View My Work <span>&rarr;</span></a>
-      <a href="{% static 'resume/Deep_Roy_Resume.pdf' %}" class="btn btn-ghost" download>Download CV <span>&#8595;</span></a>
+      <a href="{% static 'resume/Deep_Roy_CV.pdf' %}" class="btn btn-ghost" download>Download CV <span>&#8595;</span></a>
     </div>
   </div>
 
@@ -114,9 +114,10 @@
   <div class="about-text">
     <h2 class="title">About Me</h2>
     <p>
-      I'm a B.Tech Information Technology student (graduating 2027) from Serampore,
-      looking for my first developer role. Python and Django are where I'm strongest,
-      and I enjoy taking a project from database design to a clean screen people can use.
+      I'm a B.Tech Information Technology candidate (graduating in 2027) at
+      Government College of Engineering and Textile Technology, Serampore.
+      I specialize in Python and Django, and I enjoy building practical applications
+      that cover backend development, database modeling, REST APIs, and responsive front ends.
     </p>
     <ul class="traits">
       <li><svg><use href="#i-bulb"/></svg>Problem Solver</li>
@@ -135,17 +136,17 @@
   <ul class="tiles">
     <li><b>Py</b>Python</li>
     <li><b>Dj</b>Django</li>
-    <li><b>Fa</b>FastAPI</li>
-    <li><b>{ }</b>REST API</li>
-    <li><b>Re</b>React</li>
+    <li><b>DRF</b>Django REST Framework</li>
+    <li><b>{ }</b>REST API Design</li>
+    <li><b>Pg</b>PostgreSQL</li>
     <li><b>&lt;/&gt;</b>HTML5 / CSS3</li>
     <li><b>Pd</b>Pandas</li>
     <li><b>Sk</b>Scikit-learn</li>
-    <li><b>Db</b>MySQL / ORM</li>
+    <li><b>ORM</b>Django ORM</li>
     <li><b>Gt</b>Git &amp; GitHub</li>
     <li><b>Vs</b>VS Code</li>
     <li><b>DSA</b>Data Structures &amp; Algorithms</li>
-    <li><b>Sd</b>System Design</li>
+    <li><b>SQL</b>SQL / Databases</li>
     <li><b>MVC</b>MVC Pattern</li>
   </ul>
 </section>
@@ -163,10 +164,12 @@
         <div class="mock"><i></i><i></i><i></i><div class="bars"><span></span><span></span><span></span></div></div>
       </div>
       <div class="card-body">
-        <h3>Purchase Prediction <a href="https://github.com/00dep" target="_blank" rel="noopener" aria-label="GitHub repo">&#8599;</a></h3>
-        <!-- TODO: replace the link above with your real ML repo link -->
-        <p>ML model that predicts if a visitor will buy, with about 90% test accuracy, running inside a Django app.</p>
-        <small>Python <b>&bull;</b> Scikit-learn <b>&bull;</b> Django</small>
+        <h3>E-Commerce Purchase Prediction</h3>
+        <p>A Django web app that uses a tuned Random Forest model and Pandas feature engineering to provide real-time purchase predictions.</p>
+        <small>Python <b>&bull;</b> Pandas <b>&bull;</b> Scikit-learn <b>&bull;</b> Django</small>
+        <div class="project-links">
+          <a href="https://github.com/00dep/-ecommerce-purchase-prediction" target="_blank" rel="noopener">View Code &#8599;</a>
+        </div>
       </div>
     </article>
 
@@ -175,10 +178,13 @@
         <div class="mock"><i></i><i></i><i></i><div class="grid"><span></span><span></span><span></span><span></span></div></div>
       </div>
       <div class="card-body">
-        <h3>GreatKart <a href="#" target="_blank" rel="noopener" aria-label="Live demo">&#8599;</a></h3>
-        <!-- TODO: replace # with your real live demo link -->
-        <p>Full shopping site with product catalog, persistent cart and checkout, built on 5+ Django models.</p>
+        <h3>GreatKart</h3>
+        <p>A responsive e-commerce platform with catalog browsing, a persistent cart, and checkout across 5+ Django ORM models.</p>
         <small>Django <b>&bull;</b> HTML <b>&bull;</b> CSS</small>
+        <div class="project-links">
+          <a href="https://greatkart-hld2.onrender.com" target="_blank" rel="noopener">Live Demo &#8599;</a>
+          <a href="https://github.com/00dep/GreatKart" target="_blank" rel="noopener">View Code &#8599;</a>
+        </div>
       </div>
     </article>
 
@@ -187,9 +193,13 @@
         <div class="mock phone"><i></i><div class="pin"></div><div class="row"></div><div class="row"></div></div>
       </div>
       <div class="card-body">
-        <h3>Local Scout <a href="https://github.com/00dep" target="_blank" rel="noopener" aria-label="GitHub">&#8599;</a></h3>
-        <p>Find nearby places by category and location. Django REST backend with a React front end.</p>
-        <small>Django REST <b>&bull;</b> React <b>&bull;</b> CSS</small>
+        <h3>LocalScout</h3>
+        <p>A local places discovery platform with keyword/category/location search, OTP signup, wishlists, reviews, photo galleries, and admin approval.</p>
+        <small>Django REST <b>&bull;</b> PostgreSQL <b>&bull;</b> Cloudinary <b>&bull;</b> Render</small>
+        <div class="project-links">
+          <a href="https://localscout.shop" target="_blank" rel="noopener">Live Demo &#8599;</a>
+          <a href="https://github.com/00dep/LocalScout" target="_blank" rel="noopener">View Code &#8599;</a>
+        </div>
       </div>
     </article>
 
@@ -203,12 +213,12 @@
     <li>
       <span class="ico"><svg><use href="#i-cap"/></svg></span>
       <div><em>2024 &ndash; 2027</em><h3>B.Tech, Information Technology</h3><b>GCETT, Serampore</b>
-      <p>CGPA 6.4. Coursework: DSA, DBMS, Software Engineering, Web Technologies, OS, Networks.</p></div>
+      <p>CGPA 6.00/10. Coursework: DSA, DBMS, Software Engineering, Web Technologies, OS, Networks.</p></div>
     </li>
     <li>
       <span class="ico"><svg><use href="#i-laptop"/></svg></span>
       <div><em>Projects</em><h3>3 Full-Stack Apps</h3><b>Self-driven</b>
-      <p>Built and shipped projects in Python, Django, REST and React.</p></div>
+      <p>Built projects in Python, Django, REST APIs, PostgreSQL, and machine learning.</p></div>
     </li>
     <li>
       <span class="ico"><svg><use href="#i-flag"/></svg></span>

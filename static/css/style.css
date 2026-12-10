@@ -97,6 +97,9 @@ nav .nav-cta::after{display:none}
 .card p{font-size:.84rem;color:var(--muted);margin:8px 0 14px;line-height:1.55}
 .card small{font-size:.75rem;font-weight:500}
 .card small b{color:var(--o);margin:0 4px}
+.project-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.project-links a{font-size:.78rem;font-weight:700;text-decoration:none;color:var(--o)}
+.project-links a:hover{text-decoration:underline}
 
 /* steps (education + process) */
 .steps{display:grid;gap:22px;margin-top:26px}
