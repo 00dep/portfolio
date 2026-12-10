@@ -75,11 +75,16 @@ nav .nav-cta::after{display:none}
 .tiles li:hover b{border-color:var(--o);color:var(--o)}
 
 /* work */
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px}
 .card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 8px 24px -18px rgba(0,0,0,.35)}
 .thumb{height:170px;display:grid;place-items:center}
 .t1,.t3{background:var(--o-soft)}
 .t2{background:#f1f3f6}
+.fest-thumb{background:#1b2a3d}
+.fest-preview{width:78%;height:126px;padding:12px;border-radius:12px;background:#ede3c8;color:#5c1f2e;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.fest-kicker,.fest-caption{font-size:.58rem;font-weight:800;letter-spacing:.13em}
+.fest-preview strong{font-size:1.55rem;line-height:.95;letter-spacing:.02em}
+.fest-caption{align-self:flex-end;background:#5c1f2e;color:#ede3c8;padding:4px 7px;border-radius:999px}
 .mock{width:62%;height:100px;border:2.5px solid var(--ink);border-radius:8px;background:#fff;padding:22px 10px 8px;position:relative}
 .mock i{position:absolute;top:7px;width:6px;height:6px;border-radius:50%;background:var(--ink)}
 .mock i:nth-child(1){left:8px}.mock i:nth-child(2){left:18px;background:var(--o)}.mock i:nth-child(3){left:28px;background:#bbb}
@@ -138,6 +143,7 @@ nav .nav-cta::after{display:none}
 /* ---------- tablet ---------- */
 @media (max-width:1000px){
   .tiles{grid-template-columns:repeat(4,1fr)}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
   .steps.three{grid-template-columns:1fr}
   .contact-in{grid-template-columns:1fr 1fr}
   .contact h2{grid-column:1/-1;max-width:none}
@@ -147,7 +153,7 @@ nav .nav-cta::after{display:none}
   .hero-art{min-height:420px;order:-1}
   .hero-text{text-align:left}
   .about{grid-template-columns:1fr;gap:28px}
-  .cards{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
   .steps.five{grid-template-columns:repeat(3,1fr);row-gap:30px}
   .five li::after{display:none!important}
 }
